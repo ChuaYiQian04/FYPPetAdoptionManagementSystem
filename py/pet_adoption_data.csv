@@ -1,0 +1,1001 @@
+housingType,experienceLevel,petSizePreferences,hasChildren,hasOtherPet,recommendedSpecies,recommendedBreed,recommendedAge
+Landed,Expert,Small,False,True,Dog,Pug,4
+Landed,Expert,Small,True,True,Dog,Toy Poodle,4
+Landed,Beginner,Medium,False,True,Dog,Pug,5
+Landed,Expert,Small,True,True,Dog,Toy Poodle,3
+Landed,Medium,Large,False,True,Dog,German Shepherd,4
+Condo,Expert,Large,True,False,Cat,Maine Coon,1
+Condo,Beginner,Large,False,True,Cat,Maine Coon,1
+Landed,Expert,Medium,True,True,Dog,Toy Poodle,3
+Condo,Beginner,Medium,True,True,Dog,Beagle,3
+Landed,Medium,Large,False,False,Dog,German Shepherd,1
+Apartment,Beginner,Medium,False,True,Dog,Pug,3
+Condo,Beginner,Small,True,True,Dog,Beagle,6
+Apartment,Expert,Small,False,True,Cat,Persian,5
+Condo,Expert,Medium,False,False,Cat,Maine Coon,3
+Condo,Medium,Small,True,True,Dog,Toy Poodle,2
+Condo,Medium,Medium,False,False,Cat,Maine Coon,3
+Condo,Expert,Medium,False,False,Cat,Maine Coon,3
+Apartment,Expert,Large,False,False,Dog,Pug,4
+Apartment,Expert,Small,False,True,Cat,Persian,4
+Apartment,Beginner,Large,True,True,Dog,Beagle,6
+Apartment,Medium,Medium,True,False,Dog,Toy Poodle,5
+Condo,Expert,Large,False,True,Cat,Maine Coon,1
+Landed,Expert,Small,False,True,Dog,Pug,3
+Apartment,Medium,Small,True,False,Cat,Persian,4
+Landed,Expert,Large,False,False,Dog,German Shepherd,4
+Condo,Medium,Medium,True,True,Cat,Maine Coon,2
+Landed,Medium,Large,True,False,Dog,Golden Retriever,2
+Landed,Medium,Medium,True,False,Dog,Toy Poodle,6
+Landed,Beginner,Large,True,False,Dog,Golden Retriever,4
+Apartment,Beginner,Medium,False,False,Dog,Pug,4
+Condo,Medium,Large,False,False,Cat,Maine Coon,3
+Condo,Expert,Large,False,True,Cat,Maine Coon,2
+Landed,Expert,Medium,False,True,Dog,Pug,4
+Apartment,Medium,Small,True,False,Cat,Persian,5
+Condo,Beginner,Small,True,False,Dog,Beagle,5
+Apartment,Expert,Medium,False,False,Dog,Pug,2
+Apartment,Beginner,Large,False,True,Dog,Pug,5
+Apartment,Medium,Medium,True,False,Dog,Toy Poodle,5
+Landed,Beginner,Small,True,False,Dog,Beagle,5
+Condo,Expert,Large,True,False,Cat,Maine Coon,1
+Apartment,Medium,Large,False,False,Dog,Pug,6
+Apartment,Medium,Large,False,False,Dog,Pug,7
+Apartment,Beginner,Medium,True,False,Dog,Beagle,3
+Landed,Expert,Large,False,False,Dog,German Shepherd,2
+Condo,Expert,Small,False,True,Dog,Pug,6
+Condo,Beginner,Large,False,True,Cat,Maine Coon,1
+Apartment,Expert,Medium,False,False,Dog,Pug,3
+Condo,Expert,Medium,False,False,Cat,Maine Coon,1
+Apartment,Beginner,Small,True,False,Cat,British Shorthair,4
+Condo,Beginner,Medium,False,True,Cat,Maine Coon,2
+Landed,Beginner,Medium,False,True,Dog,Pug,2
+Landed,Medium,Small,False,False,Dog,Pug,6
+Landed,Medium,Small,True,False,Dog,Toy Poodle,2
+Landed,Beginner,Small,False,True,Dog,Pug,5
+Condo,Expert,Medium,True,False,Cat,Maine Coon,3
+Condo,Expert,Medium,True,False,Cat,Maine Coon,3
+Apartment,Medium,Small,False,True,Cat,Persian,5
+Apartment,Medium,Small,True,False,Cat,Persian,3
+Apartment,Expert,Small,True,False,Cat,Persian,4
+Condo,Medium,Large,True,False,Cat,Maine Coon,2
+Landed,Expert,Large,True,False,Dog,Golden Retriever,2
+Landed,Beginner,Large,False,True,Dog,German Shepherd,3
+Apartment,Medium,Small,False,True,Cat,Persian,4
+Landed,Beginner,Large,True,True,Dog,Golden Retriever,4
+Landed,Expert,Large,False,True,Dog,German Shepherd,3
+Landed,Medium,Large,True,True,Dog,Golden Retriever,4
+Apartment,Expert,Large,False,False,Dog,Pug,5
+Condo,Beginner,Medium,True,True,Dog,Beagle,3
+Condo,Expert,Small,False,True,Dog,Pug,7
+Landed,Medium,Large,True,False,Dog,Golden Retriever,2
+Condo,Medium,Medium,False,False,Cat,Maine Coon,1
+Apartment,Medium,Medium,False,False,Dog,Pug,7
+Landed,Expert,Large,True,True,Dog,Golden Retriever,2
+Landed,Beginner,Small,True,False,Dog,Beagle,5
+Apartment,Beginner,Small,False,False,Cat,British Shorthair,3
+Condo,Medium,Small,True,False,Dog,Toy Poodle,2
+Landed,Medium,Medium,False,True,Dog,Pug,5
+Landed,Expert,Small,False,True,Dog,Pug,6
+Condo,Beginner,Small,True,True,Dog,Beagle,4
+Landed,Beginner,Small,False,True,Dog,Pug,4
+Condo,Medium,Medium,False,False,Cat,Maine Coon,1
+Condo,Medium,Small,False,True,Dog,Pug,6
+Apartment,Medium,Large,True,False,Dog,Toy Poodle,3
+Condo,Medium,Small,True,False,Dog,Toy Poodle,2
+Apartment,Expert,Medium,True,False,Dog,Toy Poodle,4
+Condo,Medium,Small,False,True,Dog,Pug,3
+Landed,Expert,Medium,False,False,Dog,Pug,7
+Apartment,Beginner,Medium,True,False,Dog,Beagle,5
+Landed,Expert,Large,True,True,Dog,Golden Retriever,2
+Landed,Expert,Small,False,True,Dog,Pug,4
+Apartment,Expert,Medium,True,True,Dog,Toy Poodle,2
+Condo,Beginner,Small,True,False,Dog,Beagle,5
+Condo,Medium,Medium,False,False,Cat,Maine Coon,2
+Condo,Beginner,Small,True,False,Dog,Beagle,3
+Landed,Expert,Large,True,False,Dog,Golden Retriever,4
+Condo,Expert,Large,True,False,Cat,Maine Coon,2
+Condo,Medium,Medium,False,False,Cat,Maine Coon,2
+Landed,Beginner,Large,False,True,Dog,German Shepherd,2
+Landed,Medium,Small,False,False,Dog,Pug,4
+Apartment,Expert,Small,False,True,Cat,Persian,2
+Landed,Expert,Small,True,False,Dog,Toy Poodle,2
+Landed,Beginner,Small,True,False,Dog,Beagle,3
+Landed,Medium,Large,True,True,Dog,Golden Retriever,4
+Landed,Medium,Medium,True,False,Dog,Toy Poodle,5
+Apartment,Medium,Medium,False,True,Dog,Pug,2
+Apartment,Beginner,Large,False,False,Dog,Pug,7
+Landed,Medium,Large,True,True,Dog,Golden Retriever,1
+Condo,Beginner,Large,True,True,Dog,Beagle,5
+Apartment,Beginner,Medium,True,True,Dog,Beagle,3
+Condo,Medium,Medium,True,True,Cat,Maine Coon,1
+Landed,Medium,Medium,False,False,Dog,Pug,5
+Landed,Medium,Large,False,True,Dog,German Shepherd,1
+Condo,Expert,Medium,False,True,Cat,Maine Coon,2
+Landed,Expert,Small,False,False,Dog,Pug,2
+Apartment,Expert,Medium,True,True,Dog,Toy Poodle,6
+Condo,Beginner,Large,False,True,Cat,Maine Coon,1
+Condo,Medium,Large,False,True,Cat,Maine Coon,2
+Landed,Beginner,Small,True,True,Dog,Beagle,6
+Apartment,Beginner,Large,True,False,Dog,Beagle,6
+Apartment,Beginner,Large,False,True,Dog,Pug,6
+Landed,Medium,Medium,False,True,Dog,Pug,3
+Apartment,Expert,Large,True,False,Dog,Toy Poodle,7
+Apartment,Beginner,Small,False,False,Cat,British Shorthair,2
+Apartment,Beginner,Medium,False,False,Dog,Pug,3
+Condo,Expert,Medium,False,True,Cat,Maine Coon,3
+Landed,Medium,Medium,False,False,Dog,Pug,2
+Landed,Medium,Small,False,False,Dog,Pug,4
+Apartment,Expert,Small,False,False,Cat,Persian,2
+Condo,Medium,Medium,True,False,Cat,Maine Coon,2
+Condo,Beginner,Medium,True,True,Dog,Beagle,4
+Condo,Medium,Small,True,True,Dog,Toy Poodle,6
+Condo,Expert,Large,False,False,Cat,Maine Coon,2
+Condo,Beginner,Small,False,False,Dog,Pug,7
+Apartment,Medium,Medium,True,True,Dog,Toy Poodle,5
+Landed,Beginner,Small,False,False,Dog,Pug,6
+Apartment,Expert,Medium,True,False,Dog,Toy Poodle,6
+Landed,Beginner,Large,True,False,Dog,Golden Retriever,2
+Landed,Expert,Medium,False,False,Dog,Pug,2
+Apartment,Beginner,Medium,True,True,Dog,Beagle,4
+Landed,Beginner,Large,True,True,Dog,Golden Retriever,4
+Condo,Beginner,Medium,False,False,Cat,Maine Coon,1
+Landed,Medium,Large,True,False,Dog,Golden Retriever,4
+Apartment,Medium,Small,False,True,Cat,Persian,4
+Condo,Expert,Small,True,True,Dog,Toy Poodle,4
+Apartment,Expert,Small,True,False,Cat,Persian,3
+Apartment,Beginner,Medium,False,True,Dog,Pug,3
+Apartment,Expert,Large,False,True,Dog,Pug,5
+Apartment,Expert,Small,True,False,Cat,Persian,4
+Apartment,Medium,Small,True,True,Cat,Persian,3
+Apartment,Expert,Small,True,False,Cat,Persian,2
+Apartment,Medium,Small,True,False,Cat,Persian,2
+Condo,Medium,Medium,False,True,Cat,Maine Coon,2
+Condo,Beginner,Large,False,False,Cat,Maine Coon,2
+Landed,Beginner,Medium,True,False,Dog,Beagle,6
+Landed,Medium,Small,True,True,Dog,Toy Poodle,3
+Landed,Medium,Medium,True,True,Dog,Toy Poodle,2
+Landed,Medium,Medium,False,True,Dog,Pug,5
+Condo,Medium,Medium,False,False,Cat,Maine Coon,2
+Apartment,Medium,Small,True,False,Cat,Persian,3
+Apartment,Expert,Medium,True,False,Dog,Toy Poodle,7
+Apartment,Beginner,Medium,False,False,Dog,Pug,2
+Landed,Medium,Small,False,False,Dog,Pug,4
+Apartment,Expert,Medium,True,False,Dog,Toy Poodle,7
+Condo,Medium,Medium,False,True,Cat,Maine Coon,1
+Condo,Expert,Small,False,True,Dog,Pug,5
+Condo,Medium,Large,False,False,Cat,Maine Coon,3
+Condo,Medium,Medium,False,False,Cat,Maine Coon,3
+Apartment,Expert,Small,True,True,Cat,Persian,4
+Condo,Expert,Large,True,False,Cat,Maine Coon,2
+Landed,Medium,Large,False,False,Dog,German Shepherd,2
+Condo,Medium,Large,True,True,Cat,Maine Coon,3
+Landed,Beginner,Small,False,True,Dog,Pug,2
+Landed,Medium,Small,False,False,Dog,Pug,4
+Apartment,Expert,Large,True,True,Dog,Toy Poodle,7
+Condo,Beginner,Large,True,True,Dog,Beagle,5
+Landed,Expert,Small,False,False,Dog,Pug,2
+Apartment,Medium,Medium,False,True,Dog,Pug,6
+Condo,Medium,Small,False,False,Dog,Pug,5
+Landed,Beginner,Medium,True,False,Dog,Beagle,5
+Apartment,Beginner,Medium,True,False,Dog,Beagle,6
+Landed,Expert,Large,False,True,Dog,German Shepherd,1
+Condo,Medium,Large,True,True,Cat,Maine Coon,1
+Apartment,Medium,Large,True,True,Dog,Toy Poodle,4
+Landed,Expert,Large,True,True,Dog,Golden Retriever,1
+Condo,Beginner,Medium,True,True,Dog,Beagle,3
+Condo,Medium,Medium,True,False,Cat,Maine Coon,3
+Condo,Expert,Small,True,False,Dog,Toy Poodle,5
+Apartment,Expert,Small,True,True,Cat,Persian,3
+Condo,Expert,Large,False,True,Cat,Maine Coon,3
+Apartment,Medium,Large,True,False,Dog,Toy Poodle,6
+Apartment,Beginner,Medium,True,False,Dog,Beagle,3
+Landed,Expert,Large,False,False,Dog,German Shepherd,3
+Apartment,Medium,Medium,False,False,Dog,Pug,6
+Apartment,Expert,Medium,True,True,Dog,Toy Poodle,6
+Condo,Expert,Large,False,False,Cat,Maine Coon,1
+Condo,Expert,Small,False,False,Dog,Pug,4
+Apartment,Medium,Medium,False,True,Dog,Pug,2
+Condo,Medium,Medium,True,True,Cat,Maine Coon,1
+Apartment,Expert,Small,True,False,Cat,Persian,5
+Landed,Medium,Small,True,True,Dog,Toy Poodle,3
+Landed,Beginner,Large,True,False,Dog,Golden Retriever,4
+Apartment,Medium,Large,True,True,Dog,Toy Poodle,5
+Landed,Expert,Medium,True,False,Dog,Toy Poodle,6
+Apartment,Beginner,Medium,True,False,Dog,Beagle,5
+Condo,Medium,Small,True,True,Dog,Toy Poodle,2
+Landed,Medium,Large,True,False,Dog,Golden Retriever,1
+Apartment,Beginner,Large,True,True,Dog,Beagle,5
+Landed,Expert,Large,False,True,Dog,German Shepherd,4
+Condo,Beginner,Small,False,False,Dog,Pug,7
+Condo,Medium,Medium,False,False,Cat,Maine Coon,2
+Landed,Beginner,Small,True,False,Dog,Beagle,3
+Landed,Beginner,Large,False,True,Dog,German Shepherd,3
+Landed,Expert,Small,True,False,Dog,Toy Poodle,4
+Condo,Beginner,Large,False,False,Cat,Maine Coon,2
+Landed,Beginner,Large,True,True,Dog,Golden Retriever,4
+Apartment,Medium,Medium,True,False,Dog,Toy Poodle,6
+Landed,Beginner,Large,True,True,Dog,Golden Retriever,4
+Apartment,Medium,Medium,False,False,Dog,Pug,6
+Apartment,Beginner,Large,True,True,Dog,Beagle,6
+Condo,Expert,Small,True,False,Dog,Toy Poodle,5
+Landed,Beginner,Small,False,False,Dog,Pug,4
+Condo,Medium,Small,False,False,Dog,Pug,3
+Condo,Medium,Large,True,True,Cat,Maine Coon,2
+Landed,Medium,Small,True,True,Dog,Toy Poodle,2
+Apartment,Medium,Medium,False,True,Dog,Pug,5
+Landed,Medium,Large,False,False,Dog,German Shepherd,1
+Condo,Medium,Medium,False,True,Cat,Maine Coon,3
+Landed,Beginner,Small,False,False,Dog,Pug,6
+Landed,Expert,Small,True,False,Dog,Toy Poodle,7
+Apartment,Medium,Medium,False,False,Dog,Pug,3
+Landed,Beginner,Small,False,False,Dog,Pug,5
+Condo,Beginner,Small,False,False,Dog,Pug,3
+Apartment,Medium,Small,True,False,Cat,Persian,4
+Landed,Beginner,Large,True,False,Dog,Golden Retriever,1
+Landed,Expert,Small,False,True,Dog,Pug,3
+Condo,Beginner,Large,False,True,Cat,Maine Coon,3
+Apartment,Expert,Medium,False,False,Dog,Pug,7
+Apartment,Beginner,Medium,False,True,Dog,Pug,2
+Landed,Beginner,Large,False,False,Dog,German Shepherd,1
+Condo,Medium,Medium,True,True,Cat,Maine Coon,1
+Condo,Beginner,Small,True,False,Dog,Beagle,3
+Condo,Beginner,Small,True,False,Dog,Beagle,6
+Condo,Expert,Medium,False,True,Cat,Maine Coon,2
+Landed,Beginner,Medium,False,False,Dog,Pug,7
+Landed,Beginner,Medium,True,True,Dog,Beagle,5
+Landed,Medium,Large,True,False,Dog,Golden Retriever,4
+Landed,Expert,Small,True,False,Dog,Toy Poodle,6
+Landed,Expert,Medium,True,True,Dog,Toy Poodle,5
+Condo,Expert,Small,False,False,Dog,Pug,3
+Landed,Beginner,Large,True,False,Dog,Golden Retriever,1
+Condo,Beginner,Large,False,True,Cat,Maine Coon,2
+Landed,Expert,Medium,True,True,Dog,Toy Poodle,3
+Apartment,Beginner,Large,False,False,Dog,Pug,5
+Landed,Medium,Medium,True,True,Dog,Toy Poodle,3
+Condo,Medium,Small,True,False,Dog,Toy Poodle,6
+Landed,Medium,Medium,True,False,Dog,Toy Poodle,6
+Landed,Medium,Large,True,False,Dog,Golden Retriever,1
+Apartment,Medium,Small,False,True,Cat,Persian,3
+Condo,Medium,Small,True,True,Dog,Toy Poodle,7
+Condo,Beginner,Small,True,True,Dog,Beagle,6
+Landed,Beginner,Medium,False,False,Dog,Pug,5
+Apartment,Expert,Medium,False,False,Dog,Pug,4
+Landed,Beginner,Medium,True,True,Dog,Beagle,4
+Landed,Beginner,Large,True,False,Dog,Golden Retriever,4
+Condo,Medium,Small,False,True,Dog,Pug,3
+Apartment,Medium,Large,True,False,Dog,Toy Poodle,4
+Condo,Medium,Medium,True,True,Cat,Maine Coon,1
+Apartment,Expert,Large,False,True,Dog,Pug,3
+Condo,Medium,Small,True,False,Dog,Toy Poodle,7
+Apartment,Beginner,Small,True,True,Cat,British Shorthair,4
+Apartment,Expert,Large,True,False,Dog,Toy Poodle,6
+Landed,Medium,Medium,False,False,Dog,Pug,5
+Apartment,Expert,Large,True,False,Dog,Toy Poodle,7
+Apartment,Medium,Medium,True,False,Dog,Toy Poodle,2
+Landed,Expert,Large,True,True,Dog,Golden Retriever,4
+Condo,Expert,Medium,False,False,Cat,Maine Coon,2
+Apartment,Medium,Medium,True,False,Dog,Toy Poodle,2
+Condo,Expert,Large,True,False,Cat,Maine Coon,1
+Landed,Expert,Medium,False,False,Dog,Pug,4
+Landed,Medium,Small,False,False,Dog,Pug,5
+Apartment,Beginner,Medium,True,True,Dog,Beagle,3
+Condo,Beginner,Small,True,True,Dog,Beagle,6
+Apartment,Medium,Medium,False,True,Dog,Pug,7
+Condo,Beginner,Medium,False,True,Cat,Maine Coon,2
+Apartment,Expert,Large,False,False,Dog,Pug,4
+Apartment,Expert,Small,False,False,Cat,Persian,3
+Landed,Beginner,Medium,False,False,Dog,Pug,5
+Condo,Medium,Large,False,False,Cat,Maine Coon,1
+Landed,Medium,Large,False,False,Dog,German Shepherd,3
+Condo,Medium,Medium,True,True,Cat,Maine Coon,1
+Landed,Expert,Small,True,True,Dog,Toy Poodle,4
+Apartment,Expert,Large,True,True,Dog,Toy Poodle,3
+Apartment,Expert,Medium,False,True,Dog,Pug,3
+Landed,Medium,Large,True,True,Dog,Golden Retriever,1
+Condo,Expert,Small,True,False,Dog,Toy Poodle,2
+Landed,Medium,Medium,False,False,Dog,Pug,7
+Apartment,Expert,Medium,False,False,Dog,Pug,6
+Condo,Beginner,Large,True,False,Dog,Beagle,4
+Landed,Expert,Large,True,True,Dog,Golden Retriever,3
+Landed,Expert,Large,True,True,Dog,Golden Retriever,4
+Apartment,Expert,Small,False,False,Cat,Persian,2
+Apartment,Expert,Medium,True,False,Dog,Toy Poodle,4
+Condo,Expert,Large,False,False,Cat,Maine Coon,3
+Apartment,Expert,Small,True,False,Cat,Persian,3
+Landed,Medium,Small,False,True,Dog,Pug,4
+Landed,Medium,Medium,False,False,Dog,Pug,2
+Landed,Expert,Large,True,False,Dog,Golden Retriever,3
+Condo,Beginner,Small,True,True,Dog,Beagle,3
+Landed,Expert,Large,False,True,Dog,German Shepherd,3
+Landed,Beginner,Small,True,False,Dog,Beagle,3
+Landed,Beginner,Small,False,True,Dog,Pug,7
+Apartment,Expert,Small,False,False,Cat,Persian,3
+Apartment,Beginner,Small,False,True,Cat,British Shorthair,2
+Condo,Beginner,Medium,True,False,Dog,Beagle,6
+Apartment,Beginner,Large,True,False,Dog,Beagle,3
+Condo,Beginner,Medium,True,False,Dog,Beagle,5
+Apartment,Expert,Large,True,False,Dog,Toy Poodle,2
+Condo,Expert,Large,True,True,Cat,Maine Coon,2
+Condo,Expert,Medium,False,True,Cat,Maine Coon,2
+Condo,Beginner,Large,False,True,Cat,Maine Coon,3
+Condo,Medium,Small,False,False,Dog,Pug,7
+Apartment,Medium,Large,False,False,Dog,Pug,5
+Apartment,Medium,Medium,True,False,Dog,Toy Poodle,7
+Condo,Medium,Small,False,True,Dog,Pug,2
+Apartment,Medium,Large,True,False,Dog,Toy Poodle,4
+Apartment,Expert,Small,False,False,Cat,Persian,5
+Landed,Beginner,Small,True,True,Dog,Beagle,4
+Landed,Beginner,Large,False,False,Dog,German Shepherd,4
+Landed,Expert,Medium,False,True,Dog,Pug,5
+Condo,Medium,Large,True,True,Cat,Maine Coon,2
+Apartment,Medium,Small,False,True,Cat,Persian,3
+Landed,Beginner,Small,False,True,Dog,Pug,5
+Landed,Medium,Small,True,True,Dog,Toy Poodle,3
+Landed,Expert,Medium,False,True,Dog,Pug,7
+Condo,Expert,Large,True,True,Cat,Maine Coon,3
+Condo,Beginner,Medium,True,False,Dog,Beagle,6
+Landed,Beginner,Medium,False,True,Dog,Pug,6
+Condo,Expert,Medium,False,False,Cat,Maine Coon,1
+Condo,Expert,Medium,True,False,Cat,Maine Coon,3
+Condo,Beginner,Small,False,False,Dog,Pug,6
+Condo,Medium,Small,False,True,Dog,Pug,4
+Landed,Medium,Small,True,False,Dog,Toy Poodle,7
+Landed,Beginner,Medium,True,True,Dog,Beagle,5
+Landed,Beginner,Small,True,False,Dog,Beagle,3
+Apartment,Beginner,Medium,False,True,Dog,Pug,7
+Condo,Beginner,Small,False,True,Dog,Pug,6
+Landed,Expert,Small,True,False,Dog,Toy Poodle,2
+Apartment,Beginner,Medium,False,True,Dog,Pug,4
+Apartment,Medium,Large,False,False,Dog,Pug,7
+Condo,Medium,Large,True,False,Cat,Maine Coon,3
+Landed,Beginner,Small,False,True,Dog,Pug,7
+Landed,Beginner,Small,False,True,Dog,Pug,4
+Apartment,Medium,Medium,False,False,Dog,Pug,2
+Landed,Medium,Large,True,False,Dog,Golden Retriever,3
+Condo,Expert,Large,False,True,Cat,Maine Coon,2
+Apartment,Expert,Medium,False,True,Dog,Pug,7
+Apartment,Beginner,Large,True,False,Dog,Beagle,5
+Apartment,Expert,Medium,True,True,Dog,Toy Poodle,6
+Condo,Beginner,Medium,False,True,Cat,Maine Coon,1
+Landed,Medium,Medium,True,True,Dog,Toy Poodle,3
+Apartment,Beginner,Small,True,False,Cat,British Shorthair,4
+Condo,Expert,Small,False,False,Dog,Pug,4
+Condo,Medium,Large,False,True,Cat,Maine Coon,1
+Apartment,Medium,Medium,False,True,Dog,Pug,2
+Apartment,Expert,Small,True,True,Cat,Persian,4
+Condo,Beginner,Medium,False,False,Cat,Maine Coon,2
+Apartment,Expert,Small,True,False,Cat,Persian,5
+Landed,Expert,Small,False,False,Dog,Pug,3
+Apartment,Medium,Medium,True,True,Dog,Toy Poodle,4
+Landed,Medium,Medium,True,True,Dog,Toy Poodle,5
+Apartment,Medium,Large,False,True,Dog,Pug,5
+Apartment,Beginner,Large,False,True,Dog,Pug,2
+Condo,Medium,Large,False,True,Cat,Maine Coon,1
+Apartment,Expert,Medium,False,True,Dog,Pug,6
+Apartment,Expert,Large,False,True,Dog,Pug,2
+Apartment,Medium,Large,True,False,Dog,Toy Poodle,7
+Condo,Beginner,Small,True,True,Dog,Beagle,5
+Landed,Medium,Small,True,True,Dog,Toy Poodle,4
+Condo,Medium,Large,True,True,Cat,Maine Coon,1
+Landed,Beginner,Small,True,True,Dog,Beagle,3
+Apartment,Expert,Large,False,True,Dog,Pug,7
+Landed,Medium,Large,False,False,Dog,German Shepherd,3
+Apartment,Beginner,Medium,True,False,Dog,Beagle,3
+Landed,Beginner,Medium,True,True,Dog,Beagle,5
+Condo,Beginner,Large,False,True,Cat,Maine Coon,2
+Landed,Beginner,Large,False,True,Dog,German Shepherd,3
+Apartment,Beginner,Medium,True,True,Dog,Beagle,3
+Condo,Beginner,Large,True,True,Dog,Beagle,6
+Apartment,Expert,Small,False,True,Cat,Persian,3
+Condo,Expert,Small,True,False,Dog,Toy Poodle,7
+Apartment,Expert,Large,False,True,Dog,Pug,5
+Landed,Expert,Medium,True,False,Dog,Toy Poodle,3
+Apartment,Beginner,Medium,True,False,Dog,Beagle,3
+Apartment,Medium,Large,False,True,Dog,Pug,4
+Landed,Expert,Small,True,False,Dog,Toy Poodle,4
+Landed,Expert,Small,True,False,Dog,Toy Poodle,3
+Condo,Beginner,Small,False,True,Dog,Pug,7
+Condo,Beginner,Large,True,True,Dog,Beagle,6
+Condo,Beginner,Medium,False,True,Cat,Maine Coon,3
+Condo,Expert,Medium,False,True,Cat,Maine Coon,2
+Landed,Expert,Large,False,True,Dog,German Shepherd,1
+Condo,Expert,Small,True,True,Dog,Toy Poodle,2
+Apartment,Medium,Large,False,True,Dog,Pug,6
+Apartment,Beginner,Medium,False,False,Dog,Pug,7
+Apartment,Beginner,Small,True,False,Cat,British Shorthair,5
+Condo,Medium,Large,False,True,Cat,Maine Coon,2
+Landed,Medium,Large,False,True,Dog,German Shepherd,3
+Landed,Beginner,Medium,True,True,Dog,Beagle,4
+Apartment,Medium,Large,False,False,Dog,Pug,5
+Apartment,Medium,Small,False,False,Cat,Persian,5
+Apartment,Beginner,Small,False,True,Cat,British Shorthair,5
+Landed,Beginner,Large,True,False,Dog,Golden Retriever,2
+Condo,Expert,Small,True,True,Dog,Toy Poodle,5
+Landed,Medium,Small,False,True,Dog,Pug,5
+Condo,Beginner,Small,False,False,Dog,Pug,3
+Landed,Medium,Small,False,False,Dog,Pug,2
+Landed,Beginner,Small,False,False,Dog,Pug,4
+Condo,Expert,Medium,True,False,Cat,Maine Coon,3
+Landed,Medium,Large,True,True,Dog,Golden Retriever,4
+Apartment,Beginner,Medium,False,False,Dog,Pug,4
+Condo,Beginner,Small,False,True,Dog,Pug,6
+Landed,Beginner,Small,False,False,Dog,Pug,5
+Condo,Expert,Large,True,True,Cat,Maine Coon,2
+Apartment,Expert,Medium,False,True,Dog,Pug,2
+Condo,Beginner,Medium,False,False,Cat,Maine Coon,3
+Apartment,Medium,Medium,True,False,Dog,Toy Poodle,3
+Condo,Expert,Large,True,False,Cat,Maine Coon,3
+Landed,Medium,Medium,True,True,Dog,Toy Poodle,3
+Condo,Medium,Large,False,True,Cat,Maine Coon,3
+Apartment,Expert,Medium,True,True,Dog,Toy Poodle,4
+Apartment,Expert,Small,False,False,Cat,Persian,5
+Landed,Expert,Medium,True,True,Dog,Toy Poodle,3
+Landed,Beginner,Small,False,True,Dog,Pug,5
+Apartment,Beginner,Medium,False,False,Dog,Pug,5
+Landed,Expert,Medium,True,True,Dog,Toy Poodle,2
+Condo,Medium,Large,False,True,Cat,Maine Coon,2
+Landed,Medium,Large,False,False,Dog,German Shepherd,2
+Condo,Medium,Medium,False,True,Cat,Maine Coon,1
+Condo,Expert,Large,True,True,Cat,Maine Coon,3
+Landed,Medium,Small,False,False,Dog,Pug,2
+Landed,Beginner,Medium,False,False,Dog,Pug,4
+Apartment,Beginner,Large,False,True,Dog,Pug,4
+Apartment,Medium,Medium,False,False,Dog,Pug,5
+Apartment,Beginner,Medium,True,False,Dog,Beagle,6
+Landed,Beginner,Large,False,False,Dog,German Shepherd,2
+Condo,Medium,Large,False,True,Cat,Maine Coon,2
+Condo,Medium,Small,False,True,Dog,Pug,6
+Condo,Medium,Medium,True,True,Cat,Maine Coon,2
+Landed,Medium,Large,False,True,Dog,German Shepherd,4
+Apartment,Beginner,Large,True,False,Dog,Beagle,6
+Apartment,Expert,Small,False,True,Cat,Persian,3
+Landed,Beginner,Large,False,True,Dog,German Shepherd,4
+Apartment,Beginner,Small,True,True,Cat,British Shorthair,5
+Apartment,Expert,Small,False,True,Cat,Persian,2
+Landed,Beginner,Large,True,True,Dog,Golden Retriever,4
+Apartment,Beginner,Medium,True,False,Dog,Beagle,4
+Apartment,Beginner,Medium,False,False,Dog,Pug,3
+Condo,Beginner,Small,False,True,Dog,Pug,5
+Condo,Expert,Medium,True,True,Cat,Maine Coon,1
+Landed,Beginner,Large,True,True,Dog,Golden Retriever,3
+Landed,Beginner,Large,False,False,Dog,German Shepherd,3
+Landed,Medium,Small,False,True,Dog,Pug,3
+Apartment,Beginner,Medium,False,True,Dog,Pug,2
+Landed,Beginner,Large,True,False,Dog,Golden Retriever,2
+Condo,Beginner,Large,True,False,Dog,Beagle,6
+Landed,Expert,Large,True,True,Dog,Golden Retriever,2
+Condo,Beginner,Small,False,False,Dog,Pug,5
+Apartment,Medium,Large,False,False,Dog,Pug,5
+Landed,Medium,Large,True,True,Dog,Golden Retriever,3
+Landed,Expert,Medium,True,True,Dog,Toy Poodle,2
+Condo,Medium,Medium,True,True,Cat,Maine Coon,2
+Landed,Medium,Small,True,False,Dog,Toy Poodle,4
+Landed,Medium,Large,True,True,Dog,Golden Retriever,2
+Condo,Medium,Small,False,True,Dog,Pug,4
+Apartment,Expert,Medium,True,False,Dog,Toy Poodle,3
+Apartment,Expert,Large,False,False,Dog,Pug,3
+Apartment,Medium,Small,False,True,Cat,Persian,4
+Apartment,Beginner,Small,False,False,Cat,British Shorthair,5
+Apartment,Expert,Large,True,False,Dog,Toy Poodle,3
+Condo,Expert,Medium,True,False,Cat,Maine Coon,1
+Apartment,Expert,Medium,False,False,Dog,Pug,3
+Condo,Medium,Small,True,True,Dog,Toy Poodle,5
+Apartment,Medium,Medium,True,False,Dog,Toy Poodle,3
+Apartment,Expert,Large,False,True,Dog,Pug,2
+Condo,Medium,Small,True,True,Dog,Toy Poodle,5
+Landed,Expert,Large,False,True,Dog,German Shepherd,3
+Apartment,Medium,Large,False,True,Dog,Pug,4
+Apartment,Beginner,Small,False,True,Cat,British Shorthair,3
+Apartment,Expert,Small,True,False,Cat,Persian,4
+Condo,Beginner,Medium,True,True,Dog,Beagle,4
+Landed,Beginner,Small,False,True,Dog,Pug,5
+Landed,Beginner,Large,True,True,Dog,Golden Retriever,1
+Landed,Expert,Large,False,False,Dog,German Shepherd,4
+Apartment,Medium,Medium,True,True,Dog,Toy Poodle,3
+Apartment,Expert,Small,True,True,Cat,Persian,5
+Condo,Beginner,Large,False,True,Cat,Maine Coon,2
+Condo,Expert,Small,False,False,Dog,Pug,6
+Condo,Beginner,Small,True,False,Dog,Beagle,6
+Condo,Beginner,Medium,True,True,Dog,Beagle,3
+Apartment,Beginner,Medium,False,True,Dog,Pug,2
+Landed,Beginner,Small,True,True,Dog,Beagle,3
+Landed,Expert,Medium,True,False,Dog,Toy Poodle,5
+Landed,Expert,Small,True,True,Dog,Toy Poodle,6
+Condo,Beginner,Large,False,False,Cat,Maine Coon,2
+Landed,Beginner,Large,False,True,Dog,German Shepherd,1
+Condo,Beginner,Medium,True,False,Dog,Beagle,5
+Apartment,Expert,Small,True,True,Cat,Persian,5
+Landed,Expert,Medium,True,False,Dog,Toy Poodle,3
+Landed,Beginner,Medium,False,False,Dog,Pug,6
+Condo,Expert,Large,False,True,Cat,Maine Coon,3
+Landed,Medium,Small,False,False,Dog,Pug,6
+Landed,Expert,Small,False,True,Dog,Pug,2
+Landed,Medium,Small,True,False,Dog,Toy Poodle,2
+Condo,Medium,Medium,False,False,Cat,Maine Coon,3
+Condo,Expert,Medium,False,False,Cat,Maine Coon,3
+Landed,Beginner,Medium,True,False,Dog,Beagle,3
+Landed,Beginner,Small,True,False,Dog,Beagle,4
+Apartment,Medium,Medium,True,False,Dog,Toy Poodle,5
+Landed,Expert,Small,True,False,Dog,Toy Poodle,3
+Apartment,Expert,Large,True,True,Dog,Toy Poodle,2
+Landed,Medium,Large,True,False,Dog,Golden Retriever,4
+Apartment,Expert,Medium,True,False,Dog,Toy Poodle,3
+Condo,Expert,Medium,True,False,Cat,Maine Coon,3
+Condo,Beginner,Small,True,False,Dog,Beagle,3
+Landed,Medium,Medium,True,True,Dog,Toy Poodle,4
+Apartment,Expert,Large,False,False,Dog,Pug,5
+Apartment,Medium,Medium,False,False,Dog,Pug,5
+Apartment,Beginner,Large,False,False,Dog,Pug,3
+Condo,Expert,Medium,True,True,Cat,Maine Coon,2
+Apartment,Expert,Large,False,False,Dog,Pug,5
+Condo,Expert,Small,True,True,Dog,Toy Poodle,6
+Landed,Expert,Medium,False,False,Dog,Pug,7
+Condo,Expert,Large,True,False,Cat,Maine Coon,3
+Condo,Expert,Large,True,True,Cat,Maine Coon,2
+Apartment,Beginner,Medium,True,False,Dog,Beagle,6
+Landed,Medium,Medium,False,True,Dog,Pug,3
+Apartment,Beginner,Medium,False,True,Dog,Pug,3
+Landed,Medium,Medium,True,False,Dog,Toy Poodle,2
+Condo,Medium,Large,False,False,Cat,Maine Coon,2
+Condo,Expert,Large,True,False,Cat,Maine Coon,1
+Condo,Beginner,Large,False,False,Cat,Maine Coon,2
+Apartment,Beginner,Medium,False,True,Dog,Pug,7
+Apartment,Beginner,Small,False,True,Cat,British Shorthair,2
+Apartment,Medium,Large,False,False,Dog,Pug,5
+Apartment,Medium,Small,True,False,Cat,Persian,4
+Condo,Expert,Medium,True,False,Cat,Maine Coon,2
+Landed,Expert,Medium,False,True,Dog,Pug,6
+Apartment,Beginner,Medium,True,True,Dog,Beagle,4
+Apartment,Medium,Small,False,False,Cat,Persian,3
+Apartment,Expert,Large,False,False,Dog,Pug,3
+Condo,Medium,Medium,True,True,Cat,Maine Coon,2
+Condo,Expert,Large,False,False,Cat,Maine Coon,2
+Landed,Expert,Small,True,True,Dog,Toy Poodle,2
+Apartment,Beginner,Small,False,False,Cat,British Shorthair,4
+Condo,Beginner,Medium,False,False,Cat,Maine Coon,1
+Apartment,Medium,Medium,False,True,Dog,Pug,7
+Condo,Beginner,Large,True,True,Dog,Beagle,6
+Apartment,Expert,Large,False,False,Dog,Pug,7
+Condo,Beginner,Medium,True,False,Dog,Beagle,6
+Landed,Medium,Small,False,False,Dog,Pug,2
+Landed,Beginner,Large,True,True,Dog,Golden Retriever,2
+Landed,Medium,Medium,True,True,Dog,Toy Poodle,3
+Landed,Beginner,Small,True,True,Dog,Beagle,6
+Landed,Medium,Medium,False,False,Dog,Pug,5
+Apartment,Medium,Small,False,True,Cat,Persian,4
+Apartment,Medium,Small,True,True,Cat,Persian,4
+Landed,Expert,Medium,True,True,Dog,Toy Poodle,6
+Apartment,Medium,Small,False,True,Cat,Persian,3
+Apartment,Medium,Large,True,False,Dog,Toy Poodle,2
+Condo,Expert,Small,True,False,Dog,Toy Poodle,5
+Apartment,Medium,Large,True,True,Dog,Toy Poodle,6
+Landed,Beginner,Medium,False,False,Dog,Pug,3
+Condo,Medium,Small,False,True,Dog,Pug,4
+Condo,Expert,Small,True,False,Dog,Toy Poodle,2
+Landed,Expert,Medium,True,False,Dog,Toy Poodle,4
+Condo,Expert,Large,True,True,Cat,Maine Coon,1
+Condo,Beginner,Small,False,True,Dog,Pug,7
+Landed,Beginner,Medium,True,False,Dog,Beagle,4
+Condo,Expert,Large,False,False,Cat,Maine Coon,3
+Condo,Beginner,Medium,False,False,Cat,Maine Coon,2
+Apartment,Medium,Large,False,True,Dog,Pug,2
+Condo,Medium,Medium,True,True,Cat,Maine Coon,3
+Apartment,Beginner,Large,False,False,Dog,Pug,3
+Apartment,Medium,Medium,True,True,Dog,Toy Poodle,2
+Condo,Expert,Small,True,True,Dog,Toy Poodle,5
+Condo,Beginner,Medium,True,False,Dog,Beagle,5
+Apartment,Beginner,Small,True,False,Cat,British Shorthair,3
+Apartment,Medium,Small,False,True,Cat,Persian,2
+Condo,Expert,Medium,False,False,Cat,Maine Coon,1
+Landed,Beginner,Medium,True,True,Dog,Beagle,4
+Apartment,Medium,Small,False,False,Cat,Persian,5
+Landed,Expert,Large,True,False,Dog,Golden Retriever,4
+Apartment,Medium,Large,False,False,Dog,Pug,5
+Condo,Medium,Medium,False,True,Cat,Maine Coon,1
+Landed,Medium,Medium,False,True,Dog,Pug,3
+Condo,Expert,Small,False,False,Dog,Pug,2
+Apartment,Beginner,Large,False,False,Dog,Pug,3
+Landed,Expert,Medium,True,False,Dog,Toy Poodle,7
+Condo,Medium,Medium,True,False,Cat,Maine Coon,1
+Condo,Medium,Large,False,True,Cat,Maine Coon,3
+Landed,Expert,Medium,False,True,Dog,Pug,5
+Apartment,Medium,Small,True,True,Cat,Persian,2
+Condo,Expert,Medium,True,True,Cat,Maine Coon,3
+Apartment,Medium,Medium,True,True,Dog,Toy Poodle,4
+Condo,Beginner,Large,False,True,Cat,Maine Coon,3
+Condo,Medium,Large,True,False,Cat,Maine Coon,1
+Condo,Expert,Medium,True,True,Cat,Maine Coon,2
+Landed,Beginner,Large,False,True,Dog,German Shepherd,1
+Apartment,Expert,Small,False,True,Cat,Persian,5
+Condo,Medium,Medium,False,False,Cat,Maine Coon,2
+Condo,Beginner,Medium,True,True,Dog,Beagle,3
+Landed,Medium,Small,False,False,Dog,Pug,5
+Condo,Medium,Large,True,True,Cat,Maine Coon,3
+Apartment,Beginner,Medium,False,True,Dog,Pug,4
+Landed,Medium,Large,False,False,Dog,German Shepherd,3
+Condo,Medium,Small,True,True,Dog,Toy Poodle,2
+Condo,Medium,Medium,True,True,Cat,Maine Coon,3
+Condo,Medium,Small,True,False,Dog,Toy Poodle,5
+Landed,Beginner,Medium,False,True,Dog,Pug,4
+Condo,Expert,Large,False,False,Cat,Maine Coon,1
+Landed,Medium,Large,False,True,Dog,German Shepherd,1
+Landed,Beginner,Small,True,True,Dog,Beagle,3
+Landed,Expert,Large,True,False,Dog,Golden Retriever,3
+Condo,Medium,Large,False,False,Cat,Maine Coon,2
+Landed,Medium,Small,False,False,Dog,Pug,5
+Condo,Beginner,Medium,True,False,Dog,Beagle,3
+Landed,Beginner,Small,True,True,Dog,Beagle,3
+Condo,Expert,Large,False,False,Cat,Maine Coon,3
+Apartment,Medium,Large,False,False,Dog,Pug,2
+Landed,Medium,Small,True,False,Dog,Toy Poodle,3
+Landed,Beginner,Medium,True,True,Dog,Beagle,6
+Condo,Beginner,Medium,True,False,Dog,Beagle,6
+Condo,Beginner,Large,True,True,Dog,Beagle,5
+Landed,Medium,Small,False,False,Dog,Pug,5
+Landed,Medium,Large,True,False,Dog,Golden Retriever,2
+Landed,Beginner,Medium,False,False,Dog,Pug,2
+Apartment,Medium,Large,True,True,Dog,Toy Poodle,5
+Landed,Medium,Small,True,True,Dog,Toy Poodle,5
+Condo,Beginner,Medium,False,False,Cat,Maine Coon,1
+Condo,Medium,Small,False,False,Dog,Pug,3
+Condo,Beginner,Small,False,False,Dog,Pug,2
+Landed,Expert,Medium,False,True,Dog,Pug,6
+Landed,Medium,Small,False,True,Dog,Pug,4
+Landed,Expert,Medium,False,True,Dog,Pug,2
+Landed,Medium,Large,False,False,Dog,German Shepherd,4
+Apartment,Medium,Small,False,False,Cat,Persian,2
+Landed,Beginner,Small,True,True,Dog,Beagle,5
+Landed,Medium,Large,False,False,Dog,German Shepherd,3
+Apartment,Beginner,Medium,True,False,Dog,Beagle,6
+Condo,Medium,Large,True,True,Cat,Maine Coon,3
+Apartment,Medium,Large,False,False,Dog,Pug,2
+Condo,Beginner,Large,True,True,Dog,Beagle,6
+Apartment,Medium,Large,True,False,Dog,Toy Poodle,2
+Landed,Medium,Medium,True,False,Dog,Toy Poodle,7
+Apartment,Beginner,Medium,True,True,Dog,Beagle,4
+Apartment,Expert,Small,False,True,Cat,Persian,2
+Landed,Medium,Medium,False,True,Dog,Pug,6
+Condo,Expert,Small,False,True,Dog,Pug,5
+Condo,Expert,Large,False,False,Cat,Maine Coon,1
+Apartment,Beginner,Small,False,False,Cat,British Shorthair,5
+Landed,Medium,Small,True,False,Dog,Toy Poodle,6
+Apartment,Medium,Small,False,True,Cat,Persian,3
+Apartment,Expert,Medium,True,True,Dog,Toy Poodle,2
+Condo,Beginner,Medium,True,False,Dog,Beagle,5
+Landed,Medium,Large,False,True,Dog,German Shepherd,1
+Landed,Beginner,Large,False,True,Dog,German Shepherd,4
+Landed,Expert,Medium,True,True,Dog,Toy Poodle,3
+Apartment,Beginner,Medium,False,False,Dog,Pug,5
+Apartment,Beginner,Medium,False,True,Dog,Pug,3
+Apartment,Expert,Large,True,True,Dog,Toy Poodle,5
+Apartment,Expert,Large,False,False,Dog,Pug,3
+Landed,Expert,Large,False,False,Dog,German Shepherd,1
+Apartment,Expert,Large,False,True,Dog,Pug,7
+Apartment,Medium,Small,False,False,Cat,Persian,5
+Apartment,Expert,Large,True,False,Dog,Toy Poodle,7
+Apartment,Beginner,Large,False,True,Dog,Pug,6
+Condo,Expert,Medium,False,True,Cat,Maine Coon,1
+Condo,Expert,Large,True,False,Cat,Maine Coon,1
+Landed,Beginner,Small,True,False,Dog,Beagle,4
+Landed,Medium,Medium,False,True,Dog,Pug,5
+Apartment,Expert,Small,False,True,Cat,Persian,4
+Condo,Beginner,Large,False,False,Cat,Maine Coon,1
+Landed,Beginner,Large,True,False,Dog,Golden Retriever,4
+Landed,Beginner,Large,True,True,Dog,Golden Retriever,1
+Apartment,Beginner,Medium,False,True,Dog,Pug,7
+Condo,Expert,Large,True,False,Cat,Maine Coon,3
+Condo,Beginner,Large,True,True,Dog,Beagle,5
+Landed,Beginner,Large,True,False,Dog,Golden Retriever,2
+Condo,Beginner,Medium,False,False,Cat,Maine Coon,3
+Condo,Expert,Medium,False,True,Cat,Maine Coon,2
+Condo,Expert,Medium,False,True,Cat,Maine Coon,2
+Landed,Expert,Small,True,False,Dog,Toy Poodle,7
+Apartment,Beginner,Small,True,False,Cat,British Shorthair,4
+Apartment,Medium,Large,False,False,Dog,Pug,3
+Landed,Medium,Small,False,True,Dog,Pug,2
+Condo,Beginner,Large,False,True,Cat,Maine Coon,3
+Condo,Medium,Large,True,True,Cat,Maine Coon,3
+Apartment,Beginner,Large,False,False,Dog,Pug,3
+Landed,Medium,Small,False,False,Dog,Pug,6
+Apartment,Beginner,Medium,False,True,Dog,Pug,4
+Condo,Medium,Small,True,False,Dog,Toy Poodle,5
+Condo,Beginner,Small,True,True,Dog,Beagle,3
+Landed,Beginner,Large,True,False,Dog,Golden Retriever,4
+Apartment,Medium,Medium,False,False,Dog,Pug,3
+Landed,Expert,Large,True,True,Dog,Golden Retriever,4
+Apartment,Expert,Large,True,False,Dog,Toy Poodle,3
+Condo,Expert,Small,True,True,Dog,Toy Poodle,3
+Apartment,Medium,Small,False,False,Cat,Persian,5
+Apartment,Beginner,Large,True,True,Dog,Beagle,5
+Condo,Expert,Large,True,True,Cat,Maine Coon,1
+Apartment,Expert,Large,False,False,Dog,Pug,7
+Landed,Medium,Large,False,False,Dog,German Shepherd,4
+Landed,Expert,Small,False,False,Dog,Pug,2
+Landed,Expert,Small,True,True,Dog,Toy Poodle,5
+Apartment,Expert,Small,False,True,Cat,Persian,2
+Apartment,Beginner,Medium,True,False,Dog,Beagle,3
+Condo,Beginner,Large,True,False,Dog,Beagle,5
+Landed,Beginner,Small,True,True,Dog,Beagle,6
+Condo,Beginner,Large,True,True,Dog,Beagle,5
+Landed,Beginner,Large,True,True,Dog,Golden Retriever,3
+Condo,Medium,Small,True,False,Dog,Toy Poodle,2
+Condo,Expert,Small,True,True,Dog,Toy Poodle,3
+Apartment,Beginner,Large,False,False,Dog,Pug,4
+Landed,Beginner,Medium,True,False,Dog,Beagle,5
+Apartment,Expert,Small,True,False,Cat,Persian,2
+Apartment,Medium,Medium,True,True,Dog,Toy Poodle,3
+Landed,Expert,Small,False,False,Dog,Pug,7
+Condo,Medium,Large,False,False,Cat,Maine Coon,1
+Apartment,Expert,Small,False,False,Cat,Persian,2
+Apartment,Medium,Large,True,False,Dog,Toy Poodle,4
+Condo,Expert,Small,False,True,Dog,Pug,5
+Apartment,Medium,Large,True,True,Dog,Toy Poodle,2
+Landed,Beginner,Large,True,False,Dog,Golden Retriever,2
+Condo,Expert,Small,True,False,Dog,Toy Poodle,6
+Apartment,Expert,Small,False,True,Cat,Persian,4
+Apartment,Beginner,Medium,False,False,Dog,Pug,6
+Condo,Beginner,Medium,False,False,Cat,Maine Coon,2
+Apartment,Medium,Small,False,False,Cat,Persian,5
+Condo,Medium,Medium,False,True,Cat,Maine Coon,3
+Apartment,Beginner,Medium,False,True,Dog,Pug,3
+Landed,Expert,Medium,True,True,Dog,Toy Poodle,6
+Landed,Medium,Small,True,True,Dog,Toy Poodle,5
+Landed,Beginner,Small,False,True,Dog,Pug,5
+Apartment,Beginner,Large,False,True,Dog,Pug,3
+Landed,Medium,Small,True,False,Dog,Toy Poodle,4
+Landed,Beginner,Small,True,True,Dog,Beagle,5
+Condo,Expert,Small,True,True,Dog,Toy Poodle,2
+Condo,Expert,Small,False,True,Dog,Pug,5
+Landed,Expert,Medium,True,True,Dog,Toy Poodle,7
+Landed,Medium,Large,False,False,Dog,German Shepherd,1
+Apartment,Medium,Large,False,True,Dog,Pug,4
+Apartment,Expert,Large,False,True,Dog,Pug,2
+Condo,Medium,Small,True,False,Dog,Toy Poodle,3
+Landed,Medium,Small,False,True,Dog,Pug,2
+Apartment,Expert,Small,True,True,Cat,Persian,5
+Landed,Expert,Small,False,False,Dog,Pug,5
+Landed,Medium,Small,True,False,Dog,Toy Poodle,2
+Apartment,Expert,Large,True,True,Dog,Toy Poodle,5
+Landed,Medium,Medium,False,False,Dog,Pug,4
+Landed,Beginner,Large,True,False,Dog,Golden Retriever,2
+Landed,Medium,Medium,True,False,Dog,Toy Poodle,4
+Landed,Expert,Medium,False,False,Dog,Pug,2
+Condo,Expert,Small,False,False,Dog,Pug,5
+Landed,Expert,Large,False,True,Dog,German Shepherd,4
+Condo,Medium,Small,False,True,Dog,Pug,3
+Condo,Medium,Large,False,True,Cat,Maine Coon,2
+Landed,Beginner,Medium,False,True,Dog,Pug,3
+Apartment,Medium,Large,False,True,Dog,Pug,6
+Condo,Medium,Small,False,True,Dog,Pug,7
+Apartment,Expert,Medium,False,True,Dog,Pug,5
+Apartment,Expert,Large,True,True,Dog,Toy Poodle,7
+Landed,Beginner,Large,True,True,Dog,Golden Retriever,2
+Condo,Expert,Medium,True,True,Cat,Maine Coon,3
+Condo,Medium,Medium,False,False,Cat,Maine Coon,1
+Condo,Expert,Small,False,True,Dog,Pug,2
+Apartment,Expert,Small,True,False,Cat,Persian,2
+Condo,Expert,Medium,True,True,Cat,Maine Coon,1
+Landed,Expert,Large,False,False,Dog,German Shepherd,1
+Apartment,Beginner,Medium,False,False,Dog,Pug,2
+Apartment,Beginner,Small,False,True,Cat,British Shorthair,3
+Condo,Expert,Large,False,True,Cat,Maine Coon,1
+Apartment,Expert,Small,False,False,Cat,Persian,3
+Apartment,Medium,Medium,False,True,Dog,Pug,5
+Landed,Beginner,Medium,False,False,Dog,Pug,2
+Condo,Medium,Medium,True,True,Cat,Maine Coon,2
+Apartment,Beginner,Large,True,True,Dog,Beagle,5
+Apartment,Expert,Medium,False,True,Dog,Pug,6
+Apartment,Medium,Medium,True,True,Dog,Toy Poodle,3
+Apartment,Expert,Large,True,True,Dog,Toy Poodle,7
+Apartment,Expert,Medium,True,False,Dog,Toy Poodle,6
+Condo,Expert,Large,False,False,Cat,Maine Coon,1
+Apartment,Medium,Medium,False,True,Dog,Pug,5
+Apartment,Medium,Large,True,False,Dog,Toy Poodle,6
+Landed,Medium,Small,False,True,Dog,Pug,5
+Apartment,Beginner,Medium,False,False,Dog,Pug,5
+Apartment,Medium,Medium,False,False,Dog,Pug,2
+Landed,Expert,Medium,False,True,Dog,Pug,2
+Landed,Medium,Small,False,False,Dog,Pug,7
+Apartment,Expert,Small,False,True,Cat,Persian,5
+Condo,Medium,Medium,True,True,Cat,Maine Coon,1
+Apartment,Medium,Small,False,True,Cat,Persian,3
+Landed,Medium,Medium,False,False,Dog,Pug,4
+Landed,Expert,Large,False,True,Dog,German Shepherd,2
+Condo,Beginner,Small,False,False,Dog,Pug,4
+Landed,Expert,Small,False,False,Dog,Pug,4
+Apartment,Medium,Small,False,False,Cat,Persian,2
+Landed,Expert,Large,False,True,Dog,German Shepherd,1
+Condo,Medium,Large,True,False,Cat,Maine Coon,3
+Landed,Expert,Small,True,False,Dog,Toy Poodle,3
+Landed,Beginner,Small,True,True,Dog,Beagle,3
+Condo,Medium,Medium,True,False,Cat,Maine Coon,1
+Condo,Expert,Large,False,False,Cat,Maine Coon,2
+Condo,Beginner,Small,False,True,Dog,Pug,2
+Apartment,Medium,Large,True,True,Dog,Toy Poodle,2
+Landed,Medium,Medium,True,True,Dog,Toy Poodle,3
+Condo,Beginner,Small,True,True,Dog,Beagle,4
+Condo,Medium,Small,True,False,Dog,Toy Poodle,7
+Condo,Medium,Medium,True,True,Cat,Maine Coon,1
+Landed,Medium,Small,False,False,Dog,Pug,2
+Landed,Expert,Medium,False,False,Dog,Pug,2
+Condo,Beginner,Medium,True,True,Dog,Beagle,6
+Condo,Medium,Small,True,True,Dog,Toy Poodle,7
+Landed,Medium,Small,False,False,Dog,Pug,5
+Condo,Expert,Medium,True,False,Cat,Maine Coon,2
+Landed,Beginner,Small,False,True,Dog,Pug,3
+Landed,Expert,Medium,False,True,Dog,Pug,2
+Apartment,Expert,Large,True,True,Dog,Toy Poodle,2
+Landed,Beginner,Small,True,False,Dog,Beagle,4
+Condo,Medium,Small,True,True,Dog,Toy Poodle,7
+Apartment,Beginner,Small,False,False,Cat,British Shorthair,4
+Condo,Expert,Small,False,False,Dog,Pug,4
+Apartment,Beginner,Medium,False,True,Dog,Pug,4
+Condo,Beginner,Large,False,False,Cat,Maine Coon,1
+Apartment,Beginner,Small,True,True,Cat,British Shorthair,5
+Condo,Expert,Medium,True,True,Cat,Maine Coon,2
+Landed,Expert,Small,True,False,Dog,Toy Poodle,3
+Landed,Beginner,Medium,False,True,Dog,Pug,2
+Apartment,Medium,Large,False,True,Dog,Pug,3
+Apartment,Beginner,Large,False,True,Dog,Pug,7
+Landed,Beginner,Large,False,True,Dog,German Shepherd,4
+Condo,Beginner,Small,False,False,Dog,Pug,6
+Landed,Expert,Small,True,True,Dog,Toy Poodle,7
+Condo,Medium,Large,True,False,Cat,Maine Coon,1
+Condo,Beginner,Medium,True,True,Dog,Beagle,3
+Landed,Expert,Large,False,False,Dog,German Shepherd,2
+Landed,Expert,Large,False,False,Dog,German Shepherd,3
+Apartment,Expert,Large,False,False,Dog,Pug,7
+Apartment,Expert,Medium,True,False,Dog,Toy Poodle,4
+Apartment,Medium,Medium,False,False,Dog,Pug,6
+Condo,Expert,Small,False,True,Dog,Pug,2
+Condo,Medium,Large,False,False,Cat,Maine Coon,2
+Apartment,Beginner,Large,False,False,Dog,Pug,3
+Condo,Beginner,Small,False,False,Dog,Pug,6
+Apartment,Beginner,Large,False,False,Dog,Pug,2
+Apartment,Beginner,Medium,True,True,Dog,Beagle,3
+Landed,Beginner,Small,False,True,Dog,Pug,4
+Apartment,Beginner,Medium,False,True,Dog,Pug,4
+Landed,Medium,Small,True,True,Dog,Toy Poodle,7
+Apartment,Expert,Small,False,True,Cat,Persian,5
+Landed,Expert,Small,False,False,Dog,Pug,2
+Landed,Beginner,Large,False,False,Dog,German Shepherd,3
+Apartment,Medium,Large,True,True,Dog,Toy Poodle,2
+Condo,Expert,Small,False,True,Dog,Pug,6
+Apartment,Medium,Medium,False,False,Dog,Pug,7
+Apartment,Beginner,Medium,False,True,Dog,Pug,5
+Landed,Expert,Large,False,False,Dog,German Shepherd,2
+Landed,Beginner,Medium,False,True,Dog,Pug,4
+Condo,Expert,Large,True,True,Cat,Maine Coon,1
+Apartment,Beginner,Large,True,False,Dog,Beagle,6
+Apartment,Medium,Large,True,True,Dog,Toy Poodle,7
+Condo,Beginner,Medium,False,True,Cat,Maine Coon,1
+Condo,Beginner,Small,False,True,Dog,Pug,4
+Apartment,Beginner,Medium,False,True,Dog,Pug,5
+Landed,Medium,Large,True,False,Dog,Golden Retriever,3
+Landed,Expert,Large,True,True,Dog,Golden Retriever,1
+Condo,Medium,Medium,True,False,Cat,Maine Coon,1
+Landed,Medium,Medium,True,True,Dog,Toy Poodle,7
+Landed,Beginner,Small,True,True,Dog,Beagle,6
+Landed,Expert,Medium,False,False,Dog,Pug,7
+Landed,Medium,Small,True,False,Dog,Toy Poodle,2
+Apartment,Medium,Large,False,True,Dog,Pug,4
+Condo,Expert,Medium,False,False,Cat,Maine Coon,2
+Condo,Expert,Medium,False,True,Cat,Maine Coon,2
+Landed,Expert,Large,False,False,Dog,German Shepherd,3
+Landed,Expert,Medium,False,True,Dog,Pug,3
+Condo,Beginner,Small,True,True,Dog,Beagle,3
+Landed,Expert,Large,False,False,Dog,German Shepherd,1
+Condo,Beginner,Medium,False,False,Cat,Maine Coon,2
+Apartment,Beginner,Large,False,True,Dog,Pug,3
+Condo,Medium,Large,False,True,Cat,Maine Coon,3
+Condo,Expert,Medium,True,True,Cat,Maine Coon,2
+Condo,Beginner,Small,True,True,Dog,Beagle,5
+Apartment,Expert,Medium,True,True,Dog,Toy Poodle,3
+Apartment,Medium,Medium,True,True,Dog,Toy Poodle,2
+Landed,Medium,Large,True,False,Dog,Golden Retriever,1
+Landed,Expert,Medium,False,False,Dog,Pug,5
+Landed,Beginner,Medium,False,False,Dog,Pug,7
+Condo,Medium,Medium,False,False,Cat,Maine Coon,2
+Condo,Expert,Medium,True,False,Cat,Maine Coon,1
+Landed,Expert,Medium,False,False,Dog,Pug,6
+Apartment,Expert,Large,False,True,Dog,Pug,4
+Condo,Medium,Large,False,True,Cat,Maine Coon,3
+Apartment,Medium,Large,False,True,Dog,Pug,2
+Condo,Medium,Medium,True,True,Cat,Maine Coon,2
+Apartment,Beginner,Medium,False,False,Dog,Pug,3
+Condo,Beginner,Small,True,False,Dog,Beagle,5
+Landed,Medium,Medium,False,False,Dog,Pug,6
+Condo,Expert,Small,True,False,Dog,Toy Poodle,5
+Apartment,Beginner,Small,False,False,Cat,British Shorthair,5
+Condo,Medium,Medium,True,False,Cat,Maine Coon,3
+Landed,Expert,Small,True,False,Dog,Toy Poodle,6
+Apartment,Medium,Medium,True,False,Dog,Toy Poodle,5
+Landed,Medium,Large,False,True,Dog,German Shepherd,4
+Landed,Medium,Large,False,False,Dog,German Shepherd,2
+Apartment,Medium,Small,True,True,Cat,Persian,4
+Landed,Beginner,Small,True,False,Dog,Beagle,4
+Apartment,Expert,Small,True,True,Cat,Persian,2
+Apartment,Medium,Large,True,True,Dog,Toy Poodle,4
+Landed,Expert,Small,True,True,Dog,Toy Poodle,7
+Landed,Medium,Small,False,True,Dog,Pug,5
+Apartment,Beginner,Large,False,True,Dog,Pug,2
+Landed,Medium,Small,False,True,Dog,Pug,5
+Apartment,Beginner,Medium,True,True,Dog,Beagle,6
+Condo,Beginner,Large,False,False,Cat,Maine Coon,3
+Landed,Beginner,Small,True,True,Dog,Beagle,4
+Landed,Beginner,Medium,True,False,Dog,Beagle,4
+Condo,Expert,Large,True,True,Cat,Maine Coon,3
+Apartment,Beginner,Small,True,True,Cat,British Shorthair,5
+Apartment,Medium,Large,False,True,Dog,Pug,2
+Apartment,Beginner,Medium,False,False,Dog,Pug,7
+Apartment,Medium,Small,False,False,Cat,Persian,3
+Apartment,Expert,Small,False,True,Cat,Persian,5
+Condo,Medium,Medium,True,False,Cat,Maine Coon,2
+Condo,Expert,Small,False,True,Dog,Pug,6
+Condo,Expert,Small,False,False,Dog,Pug,2
+Apartment,Beginner,Small,False,True,Cat,British Shorthair,3
+Apartment,Expert,Medium,False,False,Dog,Pug,4
+Apartment,Expert,Medium,True,True,Dog,Toy Poodle,4
+Landed,Expert,Medium,True,False,Dog,Toy Poodle,2
+Landed,Expert,Medium,False,False,Dog,Pug,6
+Apartment,Beginner,Medium,False,True,Dog,Pug,2
+Apartment,Medium,Small,False,False,Cat,Persian,3
+Apartment,Expert,Medium,False,True,Dog,Pug,2
+Condo,Expert,Small,True,True,Dog,Toy Poodle,7
+Apartment,Expert,Medium,True,False,Dog,Toy Poodle,4
+Landed,Beginner,Small,False,False,Dog,Pug,2
+Apartment,Medium,Small,True,True,Cat,Persian,3
+Condo,Medium,Medium,True,False,Cat,Maine Coon,1
+Landed,Beginner,Large,False,False,Dog,German Shepherd,2
+Landed,Expert,Large,False,True,Dog,German Shepherd,4
+Landed,Expert,Small,True,True,Dog,Toy Poodle,3
+Landed,Beginner,Large,False,False,Dog,German Shepherd,3
+Condo,Medium,Medium,True,False,Cat,Maine Coon,2
+Apartment,Expert,Large,True,False,Dog,Toy Poodle,2
+Condo,Beginner,Large,True,True,Dog,Beagle,6
+Condo,Medium,Small,True,True,Dog,Toy Poodle,6
+Condo,Medium,Medium,True,True,Cat,Maine Coon,1
+Condo,Beginner,Medium,False,False,Cat,Maine Coon,3
+Apartment,Expert,Large,True,True,Dog,Toy Poodle,4
+Condo,Expert,Small,False,True,Dog,Pug,6
+Landed,Expert,Small,True,False,Dog,Toy Poodle,3
+Landed,Expert,Large,False,False,Dog,German Shepherd,3
+Apartment,Expert,Large,False,False,Dog,Pug,2
+Landed,Medium,Medium,True,False,Dog,Toy Poodle,5
+Apartment,Beginner,Medium,True,True,Dog,Beagle,4
+Landed,Expert,Medium,True,True,Dog,Toy Poodle,5
+Apartment,Beginner,Large,True,False,Dog,Beagle,6
+Condo,Beginner,Large,True,False,Dog,Beagle,4
+Condo,Medium,Medium,True,False,Cat,Maine Coon,3
+Condo,Beginner,Large,True,False,Dog,Beagle,5
+Landed,Medium,Medium,True,False,Dog,Toy Poodle,2
+Apartment,Medium,Large,False,False,Dog,Pug,2
+Landed,Expert,Large,False,True,Dog,German Shepherd,1
+Condo,Medium,Medium,True,True,Cat,Maine Coon,2
+Landed,Expert,Large,False,True,Dog,German Shepherd,1
+Apartment,Expert,Large,False,False,Dog,Pug,3
+Landed,Medium,Medium,False,False,Dog,Pug,6
+Apartment,Beginner,Small,True,True,Cat,British Shorthair,2
+Apartment,Expert,Small,True,True,Cat,Persian,3
+Condo,Medium,Large,True,True,Cat,Maine Coon,1
+Apartment,Medium,Medium,False,True,Dog,Pug,3
+Condo,Beginner,Small,False,True,Dog,Pug,2
+Landed,Beginner,Small,False,False,Dog,Pug,4
+Apartment,Expert,Large,False,True,Dog,Pug,5
+Condo,Medium,Small,False,True,Dog,Pug,7
+Condo,Beginner,Large,True,False,Dog,Beagle,4
+Apartment,Medium,Medium,False,False,Dog,Pug,3
+Condo,Medium,Small,False,True,Dog,Pug,7
+Apartment,Beginner,Large,False,False,Dog,Pug,7
+Apartment,Expert,Small,True,False,Cat,Persian,5
+Condo,Medium,Medium,True,True,Cat,Maine Coon,2
+Apartment,Medium,Small,False,False,Cat,Persian,2
+Landed,Beginner,Small,False,True,Dog,Pug,3
+Apartment,Medium,Large,True,False,Dog,Toy Poodle,2
+Landed,Beginner,Large,False,True,Dog,German Shepherd,1
+Condo,Medium,Large,True,False,Cat,Maine Coon,3
+Apartment,Medium,Small,True,True,Cat,Persian,2
+Landed,Beginner,Small,False,True,Dog,Pug,3
+Landed,Expert,Small,True,True,Dog,Toy Poodle,3
+Apartment,Beginner,Large,True,False,Dog,Beagle,4
